@@ -35,6 +35,7 @@ export { actionSetEmbeddableAsActiveTool } from "./actionEmbeddable";
 
 export { actionFinalize } from "./actionFinalize";
 export { actionDeselect } from "./actionDeselect";
+export { actionCancelDrawing } from "./actionCancelDrawing";
 
 export {
   actionChangeProjectName,
